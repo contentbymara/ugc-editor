@@ -23,8 +23,10 @@ Lines in [brackets] are only to be said if they actually happened. The brief ban
 | 8-11s | Miss 5 at the café, chin in hands, done already | "Café. Ten minutes in. She's over it." |
 | 11-14s | You pull the pack out, put it on the table | "So out it comes." |
 | 14-20s | Opening the pack, Miss 5 pointing at the box, shuffling | "[She knew the playground version, so she was in straight away.]" |
-| 20-24s | Miss 5 plays a card, then the Mr Wolf card close up | "Then someone played Mr Wolf. Outrage." |
-| 24-29s | Hands grabbing cards across the table | "Fifteen minutes. $19.95. Link's in the bio." |
+| 20-26s | Miss 5 plays a card, then a hand plays cards next to the coffee | "Fifteen minutes. Nobody asked for my phone." |
+| 26-29.5s | Ends on the Mr Wolf card, close up | "$19.95. Link's in the bio." |
+
+Note: no Mr Wolf card is played on camera in the 28 Nov footage. To show one being played, reshoot 3 seconds: top-down, a hand slapping the Mr Wolf card down, then the reaction.
 
 **Hooks (0-3s), record all three:**
 - A: "What's in the bag so I never hand over my phone at a café again."
