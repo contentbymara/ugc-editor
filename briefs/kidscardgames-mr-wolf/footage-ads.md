@@ -92,3 +92,24 @@ On-screen hook text for the first 3 seconds: "The sound of nobody / being on a s
 4. **Card names.** The deck in your footage shows a "Hide" card, which isn't in the brief's list (Mr Wolf, Freeze, Dinner Time). Don't name special cards in the VO apart from Mr Wolf.
 5. **Table Sound audio.** It's café noise and kids' chatter, not studio-clean. That's real, but if the brand wants pure card sounds, reshoot the shuffle at home with everything off.
 6. **Concept check-in.** Same message as before, but swap the formats to: Analogue Bag, Café Wait (Problem/Solution), Table Sound.
+
+---
+
+## Ad 4 · Stocking Filler (talk to camera, filmed 6 Dec)
+
+Source: `20261206_105736.mp4` (31.8s). Two cuts:
+
+| File | Opens on | Length |
+|---|---|---|
+| Mara_StockingFiller_01.mp4 | "While my kids are on the nap drive, it's time to fill up their Christmas stockings." | 15s |
+| Mara_StockingFiller_02.mp4 | "This is one thing that I am actually going to be putting in their Christmas stocking this year." | 11.3s |
+
+Cut from the take:
+- 0-3.5s: smiling at the camera before talking (hook must land in 2s)
+- "It's the..." drag before "What's the Time Mr Wolf game"
+- "It's a really great game to teach their numbers, counting and turn-taking." This is a learning claim, and the brief bans development claims. The brief's own line, "turn-taking, counting", is safer said as what happened: "she's counting without noticing."
+- "And it's also a fun game to play." A weak ending.
+
+Pickups needed (one take each, same spot, same hat, same light):
+1. CTA: "$19.95, and there's a two-pack if you're buying it as a gift. Link's in the bio."
+2. Pack hero: hold the pack up at chest height for 2 seconds while you say "What's the Time Mr Wolf." From 10s on, the pack sits at the bottom of the frame, inside the zone the brief says to keep clear (bottom 560px).
