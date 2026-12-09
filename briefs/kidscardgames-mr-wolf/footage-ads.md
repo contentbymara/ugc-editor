@@ -113,3 +113,9 @@ Cut from the take:
 Pickups needed (one take each, same spot, same hat, same light):
 1. CTA: "$19.95, and there's a two-pack if you're buying it as a gift. Link's in the bio."
 2. Pack hero: hold the pack up at chest height for 2 seconds while you say "What's the Time Mr Wolf." From 10s on, the pack sits at the bottom of the frame, inside the zone the brief says to keep clear (bottom 560px).
+
+### Update 9 Dec: gameplay b-roll added
+
+From "...Mr Wolf game" onwards, your voice plays over gameplay:
+Mr Wolf card close-up (111248) → you pulling the pack out at the café (104300) → Miss 5 playing a card (104603) → hands playing next to the coffee (110924).
+This also fixes the low-pack problem: it now cuts away before the pack drops below chest height. Pickup 2 is no longer needed. The CTA pickup still is.
