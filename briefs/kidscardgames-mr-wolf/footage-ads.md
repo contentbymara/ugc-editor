@@ -119,3 +119,16 @@ Pickups needed (one take each, same spot, same hat, same light):
 From "...Mr Wolf game" onwards, your voice plays over gameplay:
 Mr Wolf card close-up (111248) → you pulling the pack out at the café (104300) → Miss 5 playing a card (104603) → hands playing next to the coffee (110924).
 This also fixes the low-pack problem: it now cuts away before the pack drops below chest height. Pickup 2 is no longer needed. The CTA pickup still is.
+
+---
+
+## Update 10 Dec: voiceovers added
+
+VO files from Drive: "Mara vo analogue bag.m4a", "Mara vo Cafe wait.m4a", "Mara stocking cta.m4a".
+Finished files (no captions burned in, natural table sound at 12% under the VO, -14 LUFS):
+- Mara_AnalogueBag_VO_HookA/B/C.mp4 (24s each)
+- Mara_CafeWait_VO_HookA/B/C.mp4 (20s each)
+- Mara_StockingFiller_01.mp4 (19.7s) and _02.mp4 (16s), now ending on the CTA over gameplay
+
+Takes used: the last clean take of each line, except Analogue Bag Hook B, where take 3 is cut off, so take 2.
+Kept from her ad-libs: "What's the Time Mr Wolf game" (instead of "the wolf game") and "she's over it and bored".
