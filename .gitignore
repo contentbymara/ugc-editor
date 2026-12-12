@@ -7,3 +7,8 @@ work/
 __pycache__/
 .DS_Store
 jobs/
+
+# Per-job working files, raw footage and renders
+*/.work/
+*/Raw files/
+*/Finished videos/
