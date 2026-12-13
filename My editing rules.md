@@ -25,3 +25,6 @@ Use this order for any "trying a product" video. Aim for about 20 seconds.
 6. End on the verdict ("pretty tasty, would most likely buy it again"). No extra facts after it.
 Look: white captions in sentence case, up to 5 words at a time, on the chest (about 75% down the screen), jump cuts only, no zooms.
 Do better next time: the product must be in shot in the first second (half of viewers left by 5s before the can appeared), and add one line that says who I am (T1D mum) so the right people follow.
+
+### 12 days of cocktails (Dec 2026)
+Hook text on every cocktail video says which day it is: "Day X of my 12 days of cocktails" (e.g. "Can a mum make a daiquiri? / Day 2 of my 12 days of cocktails").
