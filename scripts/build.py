@@ -214,10 +214,11 @@ def face_centre(path, t):
     return c
 
 
-def frames(path, start, n, fps):
-    """Yield n BGR frames from `path` starting at `start`, filling 1080x1920."""
+def frames(path, start, n, fps, align=0.5):
+    """Yield n BGR frames from `path` starting at `start`, filling 1080x1920.
+    align: where to crop a frame that is taller or wider than 9:16 (0 = top/left, 0.5 = centre, 1 = bottom/right)."""
     p = subprocess.Popen(['ffmpeg', '-loglevel', 'quiet', '-ss', f'{start:.4f}', '-i', path, '-frames:v', str(n),
-                          '-vf', f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={fps}',
+                          '-vf', f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-{W})*{align}:(ih-{H})*{align},fps={fps}',
                           '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
     last = None
     for _ in range(n):
@@ -483,7 +484,7 @@ def main():
             if b - a < 1 / fps:
                 continue
             new_shot = k == 0 or (a - parts[-1]['b'] > motion['reframe_gap'] if parts else True)
-            parts.append({'clip': sg['clip'], 'a': a, 'b': b, 'at': t_out, 'seg': si, 'new_shot': new_shot})
+            parts.append({'clip': sg['clip'], 'a': a, 'b': b, 'at': t_out, 'seg': si, 'new_shot': new_shot, 'align': sg.get('align', 0.5)})
             t_out += b - a
         mine = [p for p in parts if p['seg'] == si]
         for w, s, e in wl:
@@ -630,7 +631,7 @@ def main():
     for p in parts:
         n = int(round((p['b'] - p['a']) * fps))
         cx, cy = face_centre(src(p['clip']), p['a'] + 0.3)
-        for frame in frames(src(p['clip']), p['a'], n, fps):
+        for frame in frames(src(p['clip']), p['a'], n, fps, p.get('align', 0.5)):
             t = fi / fps
             img = zoom(frame, zf[fi], cx, cy)
             for b in broll:

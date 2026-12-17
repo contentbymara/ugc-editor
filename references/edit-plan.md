@@ -61,6 +61,8 @@ segment (or set `"dur"` in seconds).
 - `punch` words that get a snap zoom (0-2 per segment).
 - `skip` optional `[[start, end], ...]` source seconds to cut inside the segment
   (a stray um qa.py keeps finding).
+- `align` optional crop position for a clip taller (or wider) than 9:16: 0 crops from the top,
+  0.5 the centre (default), 1 the bottom. Use 0 when a head is cut off at the top.
 - `beat` hook / problem / solution / proof / cta (for your own reading).
 
 **broll** each one: `clip` (the file name, as listed under broll in `.work/sorted.md`), `in` (start second inside the
