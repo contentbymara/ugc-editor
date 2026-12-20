@@ -496,7 +496,7 @@ def main():
                 w = re.sub(r"[\w']+", fixes[core], w, count=1)
             entries.append([w, ts, te])
         seg_words.append(entries)
-        for w in entries:
+        for w in ([] if sg.get('no_captions') else entries):
             if cap_words and w[0][:1] in ".%-'" and w[1] - cap_words[-1][2] < 0.6:
                 cap_words[-1][0] += w[0]; cap_words[-1][2] = w[2]
             else:
